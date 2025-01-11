@@ -1,5 +1,3 @@
-# Guides
-
 The application computes a celestial body’s positions on a given date on the celestial sphere. It generates a diagram with a curved path representing the apparent motion in the observer’s local horizontal coordinate system.
 
 The input form is divided into three sections: `LOCATION`, `LOCAL DATE`, and `CELESTIAL OBJECT`. The button `DRAW STAR PATH` (`DRAW` for short) is used to submit the request. The results will be placed on the same page below this button.
