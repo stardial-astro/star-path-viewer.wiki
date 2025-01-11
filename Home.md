@@ -1,5 +1,5 @@
 Welcome to the star-path-viewer wiki!
 
-- [Guides](Guides)
-- [Troubleshooting](Troubleshooting)
-- [Conventions](Conventions)
+1. [Guides](Guides)
+2. [Troubleshooting](Troubleshooting)
+3. [Conventions](Conventions)
